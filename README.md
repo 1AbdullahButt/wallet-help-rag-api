@@ -1,13 +1,13 @@
 # Wallet Help RAG API
 
+- **Live frontend:** https://wallet-help-rag-api.vercel.app
+- **Live API docs:** https://wallet-help-rag-api-production.up.railway.app/docs
+
 An AI help desk for **TitliPay**, a made-up digital wallet. Customers ask the same things every day: "my transfer failed", "I was charged twice", "I lost my card". This app finds the answer in the help documents and shows which document it came from. If the answer is not in the documents, it is told to say so instead of guessing.
 
 All company data here is fictional sample data.
 
 A FastAPI backend retrieves the most relevant chunks with Gemini embeddings and answers with a Gemini chat model. A one-page HTML frontend talks to the API.
-
-Live frontend: (paste your Vercel/Netlify link)
-Live API docs: (paste your Railway link)/docs
 
 ## Tech stack
 
