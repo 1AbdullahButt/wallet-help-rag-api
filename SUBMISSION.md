@@ -5,7 +5,7 @@
 | GitHub repository | https://github.com/1AbdullahButt/wallet-help-rag-api |
 | Live backend (API docs) | https://wallet-help-rag-api-production.up.railway.app/docs |
 | Live frontend | https://wallet-help-rag-api.vercel.app |
-| LinkedIn post | (paste your post link here after posting) |
+| LinkedIn post | https://lnkd.in/p/d_9tAHi9 |
 | Postman bonus | Screenshot of the collection run against the Railway URL (attach it to the form). Collection: `Mini-RAG-API.postman_collection.json` in this repo |
 
 ---
