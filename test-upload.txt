@@ -1,0 +1,2 @@
+The TitliPay help desk (sample data, fictional company) is open from 9 am to 9 pm, Monday to Saturday, through the in-app chat.
+On Sundays and public holidays, the help desk answers only urgent issues such as lost cards and failed transfers, from 10 am to 6 pm.
